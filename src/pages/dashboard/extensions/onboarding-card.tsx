@@ -1,15 +1,71 @@
 import { Card } from "shared/components/ui/card.tsx";
 import type { HTMLAttributes } from "react";
 import OnboardingSetupIcon from "assets/icons/onboarding-setup.svg";
+import RunFirstTaskIcon from "assets/icons/run-first-task.svg";
+import AddNewContactIcon from "assets/icons/add-new-contact.svg";
+import CreateFirstSequenceIcon from "assets/icons/create-first-sequence.svg";
+import AddContacts from "assets/icons/add-contacts.svg";
+
 
 import { Typography } from "@mui/material";
-import { OverdueCard } from "./replies-cards/overdue-card.tsx";
-import { PendingManualCard } from "./replies-cards/pending-manual-card.tsx";
-import { PendingAutoCard } from "./replies-cards/pending-auto-card.tsx";
-import { CompletedCard } from "./replies-cards/completed-card.tsx";
+
+const onboardingOptions = [
+  {
+    title: "Integrations Setup",
+    duration: "5 min",
+    icon: <OnboardingSetupIcon />,
+    onClick: () => {
+    },
+  },
+  {
+    title: "Add new Contact",
+    duration: "5 min",
+    icon: < AddNewContactIcon />,
+    onClick: () => {
+    },
+  },
+  {
+    title: "Create your first sequence",
+    duration: "10 min",
+    icon: <CreateFirstSequenceIcon />,
+    onClick: () => {
+    },
+  },
+  {
+    title: "Add contacts to sequence",
+    duration: "5 min",
+    icon: <AddContacts />,
+    onClick: () => {
+    },
+  },
+  {
+    title: "Run your first task",
+    duration: "10 min",
+    icon: <RunFirstTaskIcon />,
+    onClick: () => {
+    },
+  },
+];
 
 export function OnboardingCard(props: HTMLAttributes<HTMLDivElement>) {
+  const renderOnboardingOptions = () => onboardingOptions.map((option, index) =>
+    <>
+      <div key={option.title} className="flex items-center justify-between w-full h-10 cursor-pointer" onClick={option.onClick}>
+        <div className="flex items-center gap-4">
+          {option.icon}
+          <Typography fontWeight="600" fontSize="14px" color="#010E27" letterSpacing="0" lineHeight="22px">
+            {option.title}
+          </Typography>
+        </div>
 
+        <Typography fontWeight="400" fontSize="14px" color="#7A8395" letterSpacing="0" lineHeight="24px">
+          {option.duration}
+        </Typography>
+      </div>
+
+      {index !== onboardingOptions.length - 1 && <div className="h-[1px] min-h-[1px] w-full bg-[#E6E9F2]"></div>}
+    </>,
+  );
 
   return <Card {...props} className={props.className + " p-4"}>
     <div>
@@ -18,19 +74,8 @@ export function OnboardingCard(props: HTMLAttributes<HTMLDivElement>) {
       </Typography>
     </div>
 
-    <div className="flex justify-between items-center mt-2 w-full">
-      <div className="flex items-center justify-between w-full">
-        <div className="flex items-center gap-4">
-          <OnboardingSetupIcon />
-          <Typography>
-            Integrations Setup
-          </Typography>
-        </div>
-
-        <Typography>
-          5 min
-        </Typography>
-      </div>
+    <div className="flex flex-col items-center mt-2 w-full gap-4 overflow-y-auto h-full">
+      {renderOnboardingOptions()}
     </div>
 
   </Card>;

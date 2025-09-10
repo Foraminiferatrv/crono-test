@@ -17,15 +17,15 @@ body,
 
 
     ::-webkit-scrollbar {
-        width: 6px;
-        height: 6px;
+        width: 8px;
+        height: 8px;
         background-color: transparent;
     }
 
     ::-webkit-scrollbar-thumb {
         border: 1px solid transparent;
         border-radius: 20px;
-        box-shadow: rgb(0 0 0 / 24%) 0 0 0 20px inset;
+        box-shadow: rgb(0 0 0 / 14%) 0 0 0 20px inset;
         transition: all 0.3s ease;
 
         &:hover {
