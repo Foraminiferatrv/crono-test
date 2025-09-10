@@ -1,0 +1,138 @@
+{
+  "user": {
+    "name": "William",
+    "surname": "Robertson",
+    "role": "Sales"
+  },
+  "inbox": [
+    {
+      "company": "Amazon",
+      "id": "3",
+      "img": "https://cdn.brandfetch.io/idawOgYOsG/w/400/h/400/theme/dark/icon.jpeg?c=1dxbfHSJFAPEGdCLU4o5B"
+    },
+    {
+      "company": "Reddit",
+      "id": "2",
+      "img": "https://cdn.brandfetch.io/idkKwm0IT0/theme/dark/id_jo7Lzsf.svg?c=1dxbfHSJFAPEGdCLU4o5B"
+    },
+    {
+      "company": "Mc.Donalds",
+      "id": "6",
+      "img": "https://cdn.brandfetch.io/id7ETzoB9W/theme/dark/symbol.svg?c=1dxbfHSJFAPEGdCLU4o5B"
+    },
+    {
+      "company": "Medium",
+      "id": "7",
+      "img": "https://cdn.brandfetch.io/idIlQtGZ76/w/400/h/400/theme/dark/icon.jpeg?c=1dxbfHSJFAPEGdCLU4o5B"
+    },
+    {
+      "company": "Amazon",
+      "id": "1",
+      "img": "https://cdn.brandfetch.io/idawOgYOsG/w/400/h/400/theme/dark/icon.jpeg?c=1dxbfHSJFAPEGdCLU4o5B"
+    },
+    {
+      "company": "Reddit",
+      "id": "86",
+      "img": "https://api-ninjas-data.s3.us-west-2.amazonaws.com/logos/l4af26436ae9d5ae30cca7399e35ef0d8eacccbc8.png"
+    },
+    {
+      "company": "Amazon",
+      "id": "3",
+      "img": "https://cdn.brandfetch.io/idawOgYOsG/w/400/h/400/theme/dark/icon.jpeg?c=1dxbfHSJFAPEGdCLU4o5B"
+    },
+    {
+      "company": "Reddit",
+      "id": "3",
+      "img": "https://api-ninjas-data.s3.us-west-2.amazonaws.com/logos/l4af26436ae9d5ae30cca7399e35ef0d8eacccbc8.png"
+    },
+    {
+      "company": "Amazon",
+      "id": "3",
+      "img": "https://cdn.brandfetch.io/idawOgYOsG/w/400/h/400/theme/dark/icon.jpeg?c=1dxbfHSJFAPEGdCLU4o5B"
+    },
+    {
+      "company": "Reddit",
+      "id": "3",
+      "img": "https://api-ninjas-data.s3.us-west-2.amazonaws.com/logos/l4af26436ae9d5ae30cca7399e35ef0d8eacccbc8.png"
+    },
+    {
+      "company": "Amazon",
+      "id": "3",
+      "img": "https://cdn.brandfetch.io/idawOgYOsG/w/400/h/400/theme/dark/icon.jpeg?c=1dxbfHSJFAPEGdCLU4o5B"
+    },
+    {
+      "company": "Reddit",
+      "id": "3",
+      "img": "https://api-ninjas-data.s3.us-west-2.amazonaws.com/logos/l4af26436ae9d5ae30cca7399e35ef0d8eacccbc8.png"
+    },
+    {
+      "company": "Amazon",
+      "id": "3",
+      "img": "https://cdn.brandfetch.io/idawOgYOsG/w/400/h/400/theme/dark/icon.jpeg?c=1dxbfHSJFAPEGdCLU4o5B"
+    },
+    {
+      "company": "Reddit",
+      "id": "3",
+      "img": "https://api-ninjas-data.s3.us-west-2.amazonaws.com/logos/l4af26436ae9d5ae30cca7399e35ef0d8eacccbc8.png"
+    },
+    {
+      "company": "Amazon",
+      "id": "3",
+      "img": "https://cdn.brandfetch.io/idawOgYOsG/w/400/h/400/theme/dark/icon.jpeg?c=1dxbfHSJFAPEGdCLU4o5B"
+    },
+    {
+      "company": "Reddit",
+      "id": "3",
+      "img": "https://api-ninjas-data.s3.us-west-2.amazonaws.com/logos/l4af26436ae9d5ae30cca7399e35ef0d8eacccbc8.png"
+    },
+    {
+      "company": "Amazon",
+      "id": "3",
+      "img": "https://cdn.brandfetch.io/idawOgYOsG/w/400/h/400/theme/dark/icon.jpeg?c=1dxbfHSJFAPEGdCLU4o5B"
+    },
+    {
+      "company": "Reddit",
+      "id": "3",
+      "img": "https://api-ninjas-data.s3.us-west-2.amazonaws.com/logos/l4af26436ae9d5ae30cca7399e35ef0d8eacccbc8.png"
+    },
+    {
+      "company": "Amazon",
+      "id": "3",
+      "img": "https://cdn.brandfetch.io/idawOgYOsG/w/400/h/400/theme/dark/icon.jpeg?c=1dxbfHSJFAPEGdCLU4o5B"
+    },
+    {
+      "company": "Reddit",
+      "id": "3",
+      "img": "https://api-ninjas-data.s3.us-west-2.amazonaws.com/logos/l4af26436ae9d5ae30cca7399e35ef0d8eacccbc8.png"
+    },
+    {
+      "company": "Amazon",
+      "id": "3",
+      "img": "https://cdn.brandfetch.io/idawOgYOsG/w/400/h/400/theme/dark/icon.jpeg?c=1dxbfHSJFAPEGdCLU4o5B"
+    },
+    {
+      "company": "Reddit",
+      "id": "3",
+      "img": "https://api-ninjas-data.s3.us-west-2.amazonaws.com/logos/l4af26436ae9d5ae30cca7399e35ef0d8eacccbc8.png"
+    },
+    {
+      "company": "Amazon",
+      "id": "3",
+      "img": "https://cdn.brandfetch.io/idawOgYOsG/w/400/h/400/theme/dark/icon.jpeg?c=1dxbfHSJFAPEGdCLU4o5B"
+    },
+    {
+      "company": "Reddit",
+      "id": "3",
+      "img": "https://api-ninjas-data.s3.us-west-2.amazonaws.com/logos/l4af26436ae9d5ae30cca7399e35ef0d8eacccbc8.png"
+    }
+  ],
+  "tasks": {
+    "overdue": 3,
+    "pendingManual": 10,
+    "pendingAuto": {
+      "count": 20,
+      "errors": 1
+    },
+    "completed": 8
+  }
+}

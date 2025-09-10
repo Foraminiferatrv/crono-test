@@ -6,7 +6,7 @@ import tsconfigPaths from "vite-tsconfig-paths";
 
 export default defineConfig({
   plugins: [
-    svgr({ exportAsDefault: true }),
+    svgr({ exportAsDefault: true, include: "**/*.svg" }),
     react(),
     tailwindcss(),
     tsconfigPaths()],
