@@ -12,7 +12,7 @@ export function OverdueCard() {
     setCount(tasks.overdue);
   }, []);
 
-  return <div className="w-[180px] h-[86px] rounded-[12px] p-4 bg-[#FFE9E9]">
+  return <div className="min-w-[120px] w-[180px] h-[86px] rounded-[12px] p-4 bg-[#FFE9E9]">
     <Typography fontSize="24px" fontWeight="500" color="#ED4C5E">{counts}</Typography>
 
     <div className="flex items-center justify-between hover:underline cursor-pointer">

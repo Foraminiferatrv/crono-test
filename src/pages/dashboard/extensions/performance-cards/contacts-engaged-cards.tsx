@@ -10,7 +10,7 @@ export function ContactsEngagedCard() {
 
   return (
     <Card className="bg-amber-100 rounded-lg p-2 relative">
-      <Tooltip title={TOOLTIP_TEXT} arrow>
+      <Tooltip arrow title={TOOLTIP_TEXT}>
         <IconButton size="small" sx={{ color: "#7A8395", position: "absolute", right: 8, top: 7, padding: 0 }}>
           <InfoOutlineRoundedIcon sx={{ width: 16, height: 16 }} />
         </IconButton>

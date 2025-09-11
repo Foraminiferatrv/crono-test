@@ -137,11 +137,11 @@
   },
   "performance": {
     "contactsEngaged": {
-      "current": 115,
+      "current": 0,
       "target": 500
     },
     "companiesEngaged": {
-      "current": 0,
+      "current": 250,
       "target": 500
     },
     "activities": {
@@ -160,5 +160,114 @@
       "current": 50000,
       "target": 100000
     }
-  }
+  },
+  "signals": [
+    {
+      "id": 1,
+      "name": "Robert Smith",
+      "img": "https://cdn.brandfetch.io/idawOgYOsG/w/400/h/400/theme/dark/icon.jpeg?c=1dxbfHSJFAPEGdCLU4o5B",
+      "date": "Apr 2, 2025",
+      "inSequence": true,
+      "type": "role_change",
+      "description": "changed role from SDR to Senior SDR at WeRoad"
+    },
+    {
+      "id": 2,
+      "name": "Robert Smith",
+      "img": "https://cdn.brandfetch.io/idawOgYOsG/w/400/h/400/theme/dark/icon.jpeg?c=1dxbfHSJFAPEGdCLU4o5B",
+      "date": "Apr 2, 2025",
+      "inSequence": true,
+      "type": "company_change",
+      "description": "changed role from SDR to Senior SDR at WeRoad"
+    },
+    {
+      "id": 3,
+      "name": "Robert Smith",
+      "img": "https://cdn.brandfetch.io/idawOgYOsG/w/400/h/400/theme/dark/icon.jpeg?c=1dxbfHSJFAPEGdCLU4o5B",
+      "date": "Apr 2, 2025",
+      "type": "role_change",
+      "description": "changed role from SDR to Senior SDR at WeRoad"
+    },
+    {
+      "id": 4,
+      "name": "Amazon",
+      "img": "https://cdn.brandfetch.io/idawOgYOsG/w/400/h/400/theme/dark/icon.jpeg?c=1dxbfHSJFAPEGdCLU4o5B",
+      "date": "Apr 2, 2025",
+      "type": "page_view",
+      "pagesCount": 2,
+      "timeSpent": "65 sec"
+    },
+    {
+      "id": 5,
+      "name": "Amazon",
+      "img": "https://cdn.brandfetch.io/idawOgYOsG/w/400/h/400/theme/dark/icon.jpeg?c=1dxbfHSJFAPEGdCLU4o5B",
+      "date": "Apr 2, 2025",
+      "type": "page_view",
+      "pagesCount": 2,
+      "timeSpent": "65 sec"
+    },
+    {
+      "id": 6,
+      "name": "Amazon",
+      "img": "https://cdn.brandfetch.io/idawOgYOsG/w/400/h/400/theme/dark/icon.jpeg?c=1dxbfHSJFAPEGdCLU4o5B",
+      "date": "Apr 2, 2025",
+      "type": "page_view",
+      "pagesCount": 2,
+      "timeSpent": "65 sec"
+    },
+    {
+      "id": 7,
+      "name": "Amazon",
+      "img": "https://cdn.brandfetch.io/idawOgYOsG/w/400/h/400/theme/dark/icon.jpeg?c=1dxbfHSJFAPEGdCLU4o5B",
+      "date": "Apr 2, 2025",
+      "type": "page_view",
+      "pagesCount": 2,
+      "timeSpent": "65 sec"
+    },
+    {
+      "id": 8,
+      "name": "Amazon",
+      "img": "https://cdn.brandfetch.io/idawOgYOsG/w/400/h/400/theme/dark/icon.jpeg?c=1dxbfHSJFAPEGdCLU4o5B",
+      "date": "Apr 2, 2025",
+      "type": "page_view",
+      "pagesCount": 2,
+      "timeSpent": "65 sec"
+    },
+    {
+      "id": 9,
+      "name": "Amazon",
+      "img": "https://cdn.brandfetch.io/idawOgYOsG/w/400/h/400/theme/dark/icon.jpeg?c=1dxbfHSJFAPEGdCLU4o5B",
+      "date": "Apr 2, 2025",
+      "type": "page_view",
+      "pagesCount": 2,
+      "timeSpent": "65 sec"
+    },
+    {
+      "id": 10,
+      "name": "Amazon",
+      "img": "https://cdn.brandfetch.io/idawOgYOsG/w/400/h/400/theme/dark/icon.jpeg?c=1dxbfHSJFAPEGdCLU4o5B",
+      "date": "Apr 2, 2025",
+      "type": "page_view",
+      "pagesCount": 2,
+      "timeSpent": "65 sec"
+    },
+    {
+      "id": 11,
+      "name": "Amazon",
+      "img": "https://cdn.brandfetch.io/idawOgYOsG/w/400/h/400/theme/dark/icon.jpeg?c=1dxbfHSJFAPEGdCLU4o5B",
+      "date": "Apr 2, 2025",
+      "type": "page_view",
+      "pagesCount": 2,
+      "timeSpent": "65 sec"
+    },
+    {
+      "id": 12,
+      "name": "Amazon",
+      "img": "https://cdn.brandfetch.io/idawOgYOsG/w/400/h/400/theme/dark/icon.jpeg?c=1dxbfHSJFAPEGdCLU4o5B",
+      "date": "Apr 2, 2025",
+      "type": "page_view",
+      "pagesCount": 2,
+      "timeSpent": "65 sec"
+    }
+  ]
 }

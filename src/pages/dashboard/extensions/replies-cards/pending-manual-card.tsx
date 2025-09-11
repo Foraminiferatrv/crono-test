@@ -12,7 +12,7 @@ export function PendingManualCard() {
     setCount(tasks.pendingManual);
   }, []);
 
-  return <div className="w-[180px] h-[86px] rounded-[12px] p-4 bg-[#FEF3D2]">
+  return <div className="min-w-[120px] w-[180px] h-[86px] rounded-[12px] p-4 bg-[#FEF3D2]">
     <Typography fontSize="24px" fontWeight="500" color="#C69812">{counts}</Typography>
 
     <div className="flex items-center justify-between hover:underline cursor-pointer">

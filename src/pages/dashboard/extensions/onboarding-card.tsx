@@ -1,5 +1,5 @@
 import { Card } from "shared/components/ui/card.tsx";
-import type { HTMLAttributes } from "react";
+import { Fragment, type HTMLAttributes } from "react";
 import OnboardingSetupIcon from "assets/icons/onboarding-setup.svg";
 import RunFirstTaskIcon from "assets/icons/run-first-task.svg";
 import AddNewContactIcon from "assets/icons/add-new-contact.svg";
@@ -49,8 +49,10 @@ const onboardingOptions = [
 
 export function OnboardingCard(props: HTMLAttributes<HTMLDivElement>) {
   const renderOnboardingOptions = () => onboardingOptions.map((option, index) =>
-    <>
-      <div key={option.title} className="flex items-center justify-between w-full h-10 cursor-pointer" onClick={option.onClick}>
+    <Fragment key={option.title}>
+      <div
+           className={`flex items-center justify-between w-full h-10 cursor-pointer ${index === onboardingOptions.length - 1 && "mb-6"}`}
+           onClick={option.onClick}>
         <div className="flex items-center gap-4">
           {option.icon}
           <Typography fontWeight="600" fontSize="14px" color="#010E27" letterSpacing="0" lineHeight="22px">
@@ -64,7 +66,7 @@ export function OnboardingCard(props: HTMLAttributes<HTMLDivElement>) {
       </div>
 
       {index !== onboardingOptions.length - 1 && <div className="h-[1px] min-h-[1px] w-full bg-[#E6E9F2]"></div>}
-    </>,
+    </Fragment>,
   );
 
   return <Card {...props} className={props.className + " p-4"}>

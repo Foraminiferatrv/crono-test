@@ -15,7 +15,7 @@ export function PendingAutoCard() {
     setErrors(tasks.pendingAuto.errors);
   }, []);
 
-  return <div className="w-[180px] h-[86px] rounded-[12px] p-4 bg-[#EAF1FB] relative">
+  return <div className="min-w-[120px] w-[180px] h-[86px] rounded-[12px] p-4 bg-[#EAF1FB] relative">
     <Typography fontSize="24px" fontWeight="500" color="#3B85E8">{count}</Typography>
     <div className=" h-6 absolute right-[9px] top-2 rounded-full px-2 gap-1.5 bg-white flex items-center justify-center">
       <Typography fontSize="12px" fontWeight="500" color="#ED4C5E">

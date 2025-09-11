@@ -12,7 +12,7 @@ export function CompletedCard() {
     setCount(tasks.completed);
   }, []);
 
-  return <div className="w-[180px] h-[86px] rounded-[12px] p-4 bg-[#E8F5D9] relative">
+  return <div className="min-w-[120px] w-[180px] h-[86px] rounded-[12px] p-4 bg-[#E8F5D9] relative">
     <Typography fontSize="24px" fontWeight="500" color="#1A9D6E">{count}</Typography>
 
     <div className="flex items-center justify-between hover:underline cursor-pointer">

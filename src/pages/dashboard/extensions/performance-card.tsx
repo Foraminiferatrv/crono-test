@@ -6,6 +6,11 @@ import { user } from "mock.json";
 
 import { Typography } from "@mui/material";
 import { ContactsEngagedCard } from "./performance-cards/contacts-engaged-cards.tsx";
+import { CompaniesEngagedCard } from "./performance-cards/companies-engaged-cards.tsx";
+import { ActivitiesCard } from "./performance-cards/activities-cards.tsx";
+import { MeetingsCard } from "./performance-cards/meetings-cards.tsx";
+import { DealsCard } from "./performance-cards/deals-cards.tsx";
+import { PipelineCard } from "./performance-cards/pipeline-cards.tsx";
 
 export function PerformanceCard(props: HTMLAttributes<HTMLDivElement>) {
 
@@ -25,11 +30,11 @@ export function PerformanceCard(props: HTMLAttributes<HTMLDivElement>) {
 
       <div className="grid mt-2.5 grid-cols-[repeat(2,minmax(100px,184px))] grid-rows-[repeat(3,71px)] gap-2 h-full">
         <ContactsEngagedCard />
-        <ContactsEngagedCard />
-        <ContactsEngagedCard />
-        <ContactsEngagedCard />
-        <ContactsEngagedCard />
-        <ContactsEngagedCard />
+        <CompaniesEngagedCard />
+        <ActivitiesCard />
+        <MeetingsCard />
+        <DealsCard />
+        <PipelineCard />
       </div>
     </Card>
   );

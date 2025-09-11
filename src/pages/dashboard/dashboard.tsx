@@ -3,6 +3,7 @@ import { RepliesCard } from "./extensions/replies-card.tsx";
 import { TasksCard } from "./extensions/tasks-card.tsx";
 import { OnboardingCard } from "./extensions/onboarding-card.tsx";
 import { PerformanceCard } from "./extensions/performance-card.tsx";
+import { SignalsCard } from "./extensions/signals/signals-card.tsx";
 
 export function Dashboard() {
   // return <div className={"h-full w-full grid grid-cols-3 grid-rows-5 gap-2 p-4 "}>
@@ -10,7 +11,7 @@ export function Dashboard() {
     <GreetingCard />
     <RepliesCard />
     <TasksCard className="col-span-2 col-start-1 row-start-2" />
-    <GreetingCard className="col-span-2 row-span-3 col-start-1 row-start-3" />
+    <SignalsCard className="col-span-2 row-span-3 col-start-1 row-start-3" />
     <PerformanceCard className="row-span-2 col-start-3 row-start-1" />
     <OnboardingCard className="row-span-3 col-start-3 row-start-3" />
   </div>;
