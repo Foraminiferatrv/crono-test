@@ -10,6 +10,8 @@ export function AppRoutes() {
   return <Suspense fallback={<BlockLoader />}>
     <Routes>
       <Route element={<LayoutRoutes.MainLayout><Outlet /></LayoutRoutes.MainLayout>}>
+        <Route path={RoutesEnum.HOME} element={<Navigate to={RoutesEnum.DASHBOARD} />} />
+
         <Route path={RoutesEnum.DASHBOARD} element={<DashboardRoutes.Dashboard />} />
         <Route path="*" element={<>404 Page not found</>} />
       </Route>

@@ -17,7 +17,7 @@ export function TasksCard(props: HTMLAttributes<HTMLDivElement>) {
       </Typography>
     </div>
 
-    <div className="flex justify-between items-center mt-2">
+    <div className="flex justify-between items-center mt-2 max-w-[768px] m-auto">
       <OverdueCard />
       <div className="h-20  w-[1px] bg-[#E6E9F2]"></div>
       <PendingManualCard />
